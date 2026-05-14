@@ -1,0 +1,44 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+
+}
+
+
+body{
+    background-color:rgb(238, 238, 238);
+    padding: 50px;
+    
+}
+section{
+
+    background-color: white;
+    width: 400px;
+    height: 600px;
+    padding-left: 20px;
+}
+h1{
+    text-align: center;
+    
+}
+
+div input{
+    border: 1px grey solid;
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-weight: 20px;
+}
+
+button{
+    width: 300px;
+    height: 30px;
+    background-color: blue;
+    text-align: center;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
